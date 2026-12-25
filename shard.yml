@@ -1,0 +1,10 @@
+name: ara4159
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Hygiene & Bathing Guide — Interactive guide to hygiene & bathing with educational guidance, myths vs facts and FAQs (ARA 4159, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4159:
+    main: src/main.cr
